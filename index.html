@@ -347,8 +347,8 @@
   /* ---------- VIDEOS ---------- */
   .video-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
   }
   .video-frame {
     position: relative;
@@ -368,10 +368,16 @@
     border: 0;
   }
   .insta-embed-wrap {
-    max-width: 400px;
+    max-width: 820px;
     margin: 32px auto 0;
     display: flex;
     justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .insta-embed-wrap > * {
+    flex: 1 1 380px;
+    max-width: 400px;
   }
 
   /* ---------- BOOKING ---------- */
@@ -427,6 +433,7 @@
   @media (max-width: 720px) {
     .hero-inner { grid-template-columns: 1fr; }
     .hero-art { order: -1; max-width: 300px; margin: 0 auto 10px; }
+    .video-grid { grid-template-columns: 1fr; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -652,6 +659,7 @@
 
     <div class="insta-embed-wrap">
       <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFTSRxRS-4i/" data-instgrm-version="14"></blockquote>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DNW5noLORuW/" data-instgrm-version="14"></blockquote>
     </div>
 
     <p style="text-align:center; margin-top:26px; font-family:'Space Mono',monospace; font-size:0.85rem; color: var(--ink-soft);">Ready? <a href="#book">Book a lesson below ↓</a></p>
