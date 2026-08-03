@@ -367,15 +367,11 @@
     height: 100%;
     border: 0;
   }
-  .insta-frame {
-    padding-top: 0;
-    height: auto;
-    overflow: visible;
-    background: var(--paper);
+  .insta-embed-wrap {
+    max-width: 400px;
+    margin: 32px auto 0;
     display: flex;
-    align-items: center;
     justify-content: center;
-    min-height: 0;
   }
 
   /* ---------- BOOKING ---------- */
@@ -570,7 +566,7 @@
         <p>Learn to track, edit, mix and master your own music — real workflow, not just theory about software you'll never open again.</p>
       </div>
       <div class="service-card">
-        <h3>Songwriting and Theory <span class="tag">TWO PATHS</span></h3>
+        <h3>Songwriting &amp; Theory <span class="tag">FROM VISION TO SONG</span></h3>
         <p>Already writing? We'll sharpen melody, harmony, structure, and lyric craft on whatever you bring in. Starting from zero? We'll build up over months—learning chord theory, why certain progressions work, and how to bend and break the &quot;rules&quot;—so you can turn your ideas and emotions into songs that never existed before.</p>
       </div>
     </div>
@@ -652,10 +648,12 @@
       <div class="video-frame">
         <iframe src="https://www.youtube.com/embed/qBwCWImyYdQ" title="Jeremiah Jacques performance" loading="lazy" allowfullscreen></iframe>
       </div>
-      <div class="video-frame insta-frame">
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFTSRxRS-4i/" data-instgrm-version="14" style="margin:0; width:100%;"></blockquote>
-      </div>
     </div>
+
+    <div class="insta-embed-wrap">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFTSRxRS-4i/" data-instgrm-version="14"></blockquote>
+    </div>
+
     <p style="text-align:center; margin-top:26px; font-family:'Space Mono',monospace; font-size:0.85rem; color: var(--ink-soft);">Ready? <a href="#book">Book a lesson below ↓</a></p>
   </div>
 </section>
