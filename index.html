@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeremiah Jacques Music Lessons — Guitar, Drums, Vocals, Recording &amp; Songwriting | Edmond &amp; OKC</title>
+<meta name="description" content="Private one-on-one lessons in guitar, drums, vocal coaching, Logic Pro/recording, and songwriting. Taught by a touring musician, based in Edmond and serving the greater OKC area.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f2ecdb;
+    --cream-warm: #ece2c8;
+    --paper: #fbf7ec;
+    --denim: #33465c;
+    --denim-dark: #212f3f;
+    --denim-mid: #3f5570;
+    --rust: #ae5230;
+    --rust-dark: #8c3f24;
+    --rust-light: #c97b4e;
+    --gold: #c69a3a;
+    --ink: #2a2420;
+    --ink-soft: #4a4038;
+    --line: rgba(42, 36, 32, 0.18);
+    --radius: 3px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 999;
+    opacity: 0.035;
+    background-image:
+      repeating-linear-gradient(0deg, #000 0px, transparent 1px, transparent 2px),
+      repeating-linear-gradient(90deg, #000 0px, transparent 1px, transparent 2px);
+    background-size: 3px 3px;
+    mix-blend-mode: multiply;
+  }
+
+  h1, h2, h3, .display {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--denim-dark);
+    margin: 0;
+  }
+
+  .eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--rust-dark);
+    font-weight: 700;
+  }
+
+  a { color: var(--rust-dark); }
+
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- NAV ---------- */
+  header.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--cream);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    max-width: 980px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .nav-name {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--denim-dark);
+    text-decoration: none;
+  }
+  .nav-links {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+  .nav-links a {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--ink-soft);
+    border-bottom: 2px solid transparent;
+    padding-bottom: 2px;
+  }
+  .nav-links a:hover { border-color: var(--rust); color: var(--rust-dark); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    background: var(--denim-dark);
+    color: var(--cream);
+    padding: 76px 24px 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(198,154,58,0.16), transparent 70%);
+  }
+  .hero-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+  }
+  .hero .eyebrow { color: var(--gold); }
+  .hero h1 {
+    color: var(--paper);
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    line-height: 1.04;
+    margin: 10px 0 18px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--rust-light);
+  }
+  .hero p.lede {
+    color: rgba(242,236,219,0.86);
+    font-size: 1.08rem;
+    max-width: 46ch;
+    margin-bottom: 26px;
+  }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  .btn {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: var(--radius);
+    border: 1.5px solid transparent;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-rust {
+    background: var(--rust);
+    color: var(--paper);
+    box-shadow: 3px 3px 0 var(--rust-dark);
+  }
+  .btn-rust:hover { box-shadow: 4px 4px 0 var(--rust-dark); }
+  .btn-outline {
+    background: transparent;
+    border-color: rgba(242,236,219,0.5);
+    color: var(--paper);
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* signature illustration: strings + capo tally */
+  .hero-art { display: flex; justify-content: center; }
+  .hero-art svg { width: 100%; max-width: 380px; height: auto; }
+
+  /* ---------- SECTION SHELL ---------- */
+  section { padding: 60px 24px; }
+  .section-head { margin-bottom: 34px; max-width: 60ch; }
+  .section-head h2 {
+    font-size: clamp(1.7rem, 3.4vw, 2.2rem);
+    margin-top: 8px;
+  }
+  .section-head p { color: var(--ink-soft); margin-top: 10px; }
+
+  /* ---------- SERVICES ---------- */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+  }
+  .service-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--rust);
+    padding: 22px 22px 20px;
+    border-radius: var(--radius);
+  }
+  .service-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .service-card .tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    color: var(--rust-dark);
+    letter-spacing: 0.08em;
+  }
+  .service-card p { color: var(--ink-soft); font-size: 0.96rem; margin: 0; }
+
+  /* ---------- RATES: chalkboard-style menu card ---------- */
+  .rates-section { background: var(--cream-warm); }
+  .menu-card {
+    background: var(--denim-dark);
+    color: var(--paper);
+    border-radius: var(--radius);
+    padding: 34px 30px;
+    position: relative;
+    box-shadow: 6px 6px 0 rgba(174,82,48,0.35);
+  }
+  .menu-card::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px dashed rgba(242,236,219,0.25);
+    pointer-events: none;
+  }
+  .menu-title {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.1rem;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 22px;
+    letter-spacing: 0.02em;
+  }
+  .menu-rows { display: grid; gap: 14px; }
+  .menu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    border-bottom: 1px dotted rgba(242,236,219,0.3);
+    padding-bottom: 10px;
+  }
+  .menu-row .who {
+    font-size: 1rem;
+  }
+  .menu-row .who small {
+    display: block;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.68rem;
+    color: rgba(242,236,219,0.55);
+    letter-spacing: 0.04em;
+    margin-top: 2px;
+  }
+  .menu-row .price {
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--rust-light);
+    white-space: nowrap;
+  }
+  .menu-note {
+    margin-top: 22px;
+    font-size: 0.85rem;
+    color: rgba(242,236,219,0.7);
+    text-align: center;
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 0.01em;
+  }
+
+  .area-note {
+    margin-top: 22px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+  .area-note strong { color: var(--denim-dark); }
+
+  /* ---------- ABOUT ---------- */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .about-body p { color: var(--ink-soft); }
+  .pull-tag {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--denim);
+    border-left: 3px solid var(--gold);
+    padding-left: 16px;
+    margin: 22px 0;
+  }
+
+  .about-photo {
+    margin: 28px auto 0;
+    max-width: 340px;
+  }
+  .about-photo img {
+    display: block;
+    width: 100%;
+    border-radius: var(--radius);
+    border: 4px solid var(--paper);
+    outline: 1px solid var(--line);
+    box-shadow: 6px 6px 0 rgba(174,82,48,0.3);
+  }
+  .about-photo figcaption {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    color: var(--ink-soft);
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  /* ---------- VIDEOS ---------- */
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .video-frame {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* 16:9 */
+    background: var(--denim-dark);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    box-shadow: 4px 4px 0 rgba(174,82,48,0.25);
+  }
+  .video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .insta-frame {
+    padding-top: 0;
+    height: auto;
+    background: var(--paper);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 340px;
+  }
+
+  /* ---------- BOOKING ---------- */
+  .booking-section { background: var(--denim-dark); color: var(--paper); }
+  .booking-section .eyebrow { color: var(--gold); }
+  .booking-section .section-head h2 { color: var(--paper); }
+  .booking-section .section-head p { color: rgba(242,236,219,0.75); }
+  .book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .book-card {
+    background: rgba(242,236,219,0.06);
+    border: 1px solid rgba(242,236,219,0.18);
+    border-radius: var(--radius);
+    padding: 26px;
+  }
+  .book-card .eyebrow { color: var(--rust-light); }
+  .book-card h3 { color: var(--paper); font-size: 1.4rem; margin: 8px 0 6px; }
+  .book-card p { color: rgba(242,236,219,0.75); font-size: 0.92rem; margin-bottom: 18px; }
+  .book-card .btn-rust { box-shadow: 3px 3px 0 rgba(0,0,0,0.35); }
+
+  .book-locations {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    color: rgba(242,236,219,0.55);
+    margin-top: 14px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    padding: 40px 24px 50px;
+    text-align: center;
+  }
+  footer .foot-name {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    color: var(--denim-dark);
+    margin-bottom: 6px;
+  }
+  footer p { color: var(--ink-soft); font-size: 0.88rem; margin: 4px 0; }
+  footer a { text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .foot-divider {
+    width: 40px;
+    height: 2px;
+    background: var(--rust);
+    margin: 20px auto;
+  }
+
+  @media (max-width: 720px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-art { order: -1; max-width: 300px; margin: 0 auto 10px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-name" href="#top">Jeremiah Jacques</a>
+    <nav class="nav-links">
+      <a href="#lessons">Lessons</a>
+      <a href="#rates">Rates</a>
+      <a href="#about">About</a>
+      <a href="#book">Book a Lesson</a>
+      <a href="mailto:jerjacques@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Edmond &amp; Greater OKC · One-on-One Lessons</div>
+      <h1>Learn from a <em>working musician and songwriter,</em><br>not a method book.</h1>
+      <p class="lede">Private lessons in guitar, bass, drums, vocals, Logic Pro recording, songwriting and music theory — taught by a working musician with decades of experience.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-rust" href="#book">Book a Lesson</a>
+        <a class="btn btn-outline" href="#lessons">See What I Teach</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="rig" viewBox="0 0 560 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- guitar body: waisted figure-8 outline, not a round drum -->
+        <path d="M60,82
+                 C60,52 90,30 124,30
+                 C152,30 174,46 176,62
+                 C178,46 204,24 244,24
+                 C288,24 320,52 320,86
+                 C320,122 288,148 244,148
+                 C210,148 188,132 178,112
+                 C168,132 142,148 108,148
+                 C68,148 60,112 60,82 Z"
+              stroke="#d3a672" stroke-width="2" fill="none" stroke-linejoin="round"/>
+        <!-- sound hole + rosette -->
+        <circle cx="222" cy="86" r="20" stroke="#d3a672" stroke-width="2" fill="none"/>
+        <circle cx="222" cy="86" r="26" stroke="#d3a672" stroke-width="1" fill="none" opacity="0.55"/>
+        <!-- neck -->
+        <g stroke="#d3a672" stroke-width="2" stroke-linecap="round">
+          <line x1="315" y1="52" x2="430" y2="32"/>
+          <line x1="315" y1="75" x2="430" y2="55"/>
+        </g>
+        <!-- frets -->
+        <g stroke="#d3a672" stroke-width="1" opacity="0.6">
+          <line x1="345" y1="48.5" x2="345" y2="70.5"/>
+          <line x1="375" y1="43.5" x2="375" y2="65.5"/>
+          <line x1="405" y1="38.5" x2="405" y2="60.5"/>
+        </g>
+        <!-- strings -->
+        <g stroke="#d3a672" stroke-width="0.7" opacity="0.7">
+          <line x1="150" y1="58.0" x2="425" y2="35.0"/>
+          <line x1="150" y1="62.8" x2="425" y2="39.8"/>
+          <line x1="150" y1="67.6" x2="425" y2="44.6"/>
+          <line x1="150" y1="72.4" x2="425" y2="49.4"/>
+          <line x1="150" y1="77.2" x2="425" y2="54.2"/>
+          <line x1="150" y1="82.0" x2="425" y2="59.0"/>
+        </g>
+        <!-- headstock -->
+        <path d="M430,32 L465,12 L478,26 L478,46 L462,58 L430,55 Z"
+              stroke="#d3a672" stroke-width="2" fill="none" stroke-linejoin="round"/>
+        <g fill="#d3a672">
+          <circle cx="440" cy="26" r="2.4"/>
+          <circle cx="455" cy="16" r="2.4"/>
+          <circle cx="470" cy="20" r="2.4"/>
+          <circle cx="470" cy="42" r="2.4"/>
+          <circle cx="455" cy="54" r="2.4"/>
+          <circle cx="440" cy="52" r="2.4"/>
+        </g>
+        <!-- harmonica rack -->
+        <rect x="345" y="118" width="80" height="16" rx="3" stroke="#d3a672" stroke-width="2" fill="none"/>
+        <g stroke="#d3a672" stroke-width="1.4">
+          <line x1="353" y1="118" x2="353" y2="134"/>
+          <line x1="365" y1="118" x2="365" y2="134"/>
+          <line x1="377" y1="118" x2="377" y2="134"/>
+          <line x1="389" y1="118" x2="389" y2="134"/>
+          <line x1="401" y1="118" x2="401" y2="134"/>
+          <line x1="413" y1="118" x2="413" y2="134"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:14px;">A Note on Why I Teach</div>
+    <div class="pull-tag" style="max-width:64ch; font-size:1.15rem; margin-bottom:0;">
+      According to Fender's research, 9 out of 10 people who pick up the guitar quit within their first year. I don't think it's because guitar is too hard — I think it's because too many people either try to go it alone, or get taught in a way that makes them forget why they wanted to play in the first place.
+      <br><br>
+      My goal is to make sure you're part of the 10% who stick with it — and that goes for whatever you come to me with: guitar, bass, singing, songwriting, production, or anything else you want to learn. More than that, I want to teach you how to become your own teacher — so music stays a source of joy, creativity, and growth for the rest of your life.
+    </div>
+    <div style="margin-top:16px; font-family:'Space Mono',monospace; font-size:0.8rem; letter-spacing:0.04em; color: var(--ink-soft);">— Jeremiah Jacques</div>
+  </div>
+</section>
+
+<section id="lessons">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What I Teach</div>
+      <h2>Six paths, one teacher</h2>
+      <p>Every lesson is one-on-one and built around what you actually want to play, write, or record — not a fixed curriculum you're forced to follow.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Guitar <span class="tag">ACOUSTIC / ELECTRIC</span></h3>
+        <p>From first chords to advanced technique — fingerstyle, lead playing, rhythm, and improvisation, drawn from years of gigging and recording across rock, funk, folk, and everything in between.</p>
+      </div>
+      <div class="service-card">
+        <h3>Bass Guitar <span class="tag">GROOVE &amp; FOUNDATION</span></h3>
+        <p>Learn to lock in with a drummer, build a groove from the ground up, and understand the role bass plays in holding a song together — whether you're starting fresh or switching over from guitar.</p>
+      </div>
+      <div class="service-card">
+        <h3>Drums <span class="tag">FULL KIT</span></h3>
+        <p>Groove, timing, and independence — built up at a pace that fits complete beginners and returning players alike.</p>
+      </div>
+      <div class="service-card">
+        <h3>Vocal Coaching <span class="tag">TECHNIQUE &amp; PERFORMANCE</span></h3>
+        <p>Breath support, range, tone, and the practical stagecraft of actually performing a song in front of people.</p>
+      </div>
+      <div class="service-card">
+        <h3>Logic Pro &amp; Recording <span class="tag">HOME STUDIO</span></h3>
+        <p>Learn to track, edit, mix and master your own music — real workflow, not just theory about software you'll never open again.</p>
+      </div>
+      <div class="service-card">
+        <h3>Songwriting and Theory <span class="tag">TWO PATHS</span></h3>
+        <p>Already writing? We'll sharpen melody, harmony, structure, and lyric craft on whatever you bring in. Starting from zero? We'll build up over months—learning chord theory, why certain progressions work, and how to bend and break the &quot;rules&quot;—so you can turn your ideas and emotions into songs that never existed before.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rates" class="rates-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Rates</div>
+      <h2>Lesson Pricing</h2>
+      <p>Pick your lesson length and location when you book.</p>
+      <p>Not sure if we're a good fit? Book a single lesson—no long-term commitment required.</p>
+      <p>Questions before booking? Don't hesitate to <a href="mailto:jerjacques@gmail.com">reach out</a>.</p>
+    </div>
+
+    <div class="menu-card">
+      <div class="menu-title">— Lesson Rates —</div>
+      <div class="menu-rows">
+        <div class="menu-row">
+          <div class="who">30-Minute Lesson<small>My place, or Google Meet</small></div>
+          <div class="price">$30</div>
+        </div>
+        <div class="menu-row">
+          <div class="who">30-Minute Lesson<small>I come to you</small></div>
+          <div class="price">$40</div>
+        </div>
+        <div class="menu-row">
+          <div class="who">55-Minute Lesson<small>My place, or Google Meet</small></div>
+          <div class="price">$55</div>
+        </div>
+        <div class="menu-row" style="border-bottom:none; padding-bottom:0;">
+          <div class="who">55-Minute Lesson<small>I come to you</small></div>
+          <div class="price">$65</div>
+        </div>
+      </div>
+      <div class="menu-note">Location is selected as part of booking</div>
+    </div>
+
+    <div class="area-note">
+      <strong>Service area:</strong> Based in Edmond, OK. Happy to travel into the greater Oklahoma City area for the "I come to you" rate — just keeping drive times reasonable, so if you're on the far edge of the metro, drop a line before booking to confirm it'll work.
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="section-head">
+      <div class="eyebrow">About</div>
+      <h2>Musician, teacher, troubadour</h2>
+    </div>
+    <div class="about-body">
+      <p>I've spent 12 years teaching middle and high school students, honing the ability to make complex ideas clear, engaging, and memorable. And I've spent three decades writing &amp; performing music — from playing in an alt-rock band gigging bars in college to writing, recording, and producing an indie rock album entirely myself, a vinyl pressing that sold out. These days I also tour a solo lecture/concert about Bob Dylan's songs and impact. Different genres, same instinct: I've spent years learning how songs and arrangements actually work — and what makes great music connect. I'd love to help you do the same.</p>
+      <p class="pull-tag">"Yer songs are great" — Wayne Coyne, Flaming Lips</p>
+      <p>Whether you're picking up an instrument for the first time, looking to take your playing to the next level, writing your very first song, trying to add more harmonic and rhythmic depth to your music, or finally finishing that song that's been sitting half-written for a year, I'll meet you where you are. And we'll have a lot of fun discovering just how rewarding making music can be.</p>
+      <figure class="about-photo">
+        <img src="jeremiah-performance.png" alt="Jeremiah Jacques performing live with guitar and harmonica">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="watch">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">In Action</div>
+      <h2>See and hear it for yourself</h2>
+    </div>
+    <div class="video-grid">
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/gZWxHdV--jA" title="Jeremiah Jacques performance" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/49nmZKnxNws" title="Jeremiah Jacques performance" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/TjrkjTmkxsM" title="Jeremiah Jacques performance" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/qBwCWImyYdQ" title="Jeremiah Jacques performance" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <div class="video-frame insta-frame">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DFTSRxRS-4i/" data-instgrm-version="14" style="margin:0; width:100%;"></blockquote>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:26px; font-family:'Space Mono',monospace; font-size:0.85rem; color: var(--ink-soft);">Ready? <a href="#book">Book a lesson below ↓</a></p>
+  </div>
+</section>
+
+<script async src="//www.instagram.com/embed.js"></script>
+
+<section id="book" class="booking-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Book a Lesson</div>
+      <h2>Grab a time that works</h2>
+      <p>Choose your lesson length below, then pick your location (my place, your place, or Google Meet) during booking.</p>
+    </div>
+    <div class="book-grid">
+      <div class="book-card">
+        <div class="eyebrow">Short &amp; Focused</div>
+        <h3>30-Minute Lesson</h3>
+        <p>Great for younger students, quick tune-ups, or a lighter weekly commitment.</p>
+        <a class="btn btn-rust" href="https://cal.com/jeremiah-jacques-mgfsjl/30-min-lesson" target="_blank" rel="noopener">Book 30 Minutes</a>
+        <div class="book-locations">$30 my place / Meet &nbsp;·&nbsp; $40 your place</div>
+      </div>
+      <div class="book-card">
+        <div class="eyebrow">Full Session</div>
+        <h3>55-Minute Lesson</h3>
+        <p>Room to really dig in — best for older students, recording sessions, and songwriting work.</p>
+        <a class="btn btn-rust" href="https://cal.com/jeremiah-jacques-mgfsjl/55min" target="_blank" rel="noopener">Book 55 Minutes</a>
+        <div class="book-locations">$55 my place / Meet &nbsp;·&nbsp; $65 your place</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-name">Jeremiah Jacques Music Lessons</div>
+  <p>Guitar · Bass · Drums · Vocal Coaching · Logic Pro &amp; Recording · Songwriting &amp; Theory</p>
+  <p>Edmond &amp; Greater Oklahoma City</p>
+  <div class="foot-divider"></div>
+  <p><a href="mailto:jerjacques@gmail.com">jerjacques@gmail.com</a></p>
+  <p><a href="https://dylansongshistory.github.io/dsh/" target="_blank" rel="noopener">Also see: Bob Dylan and the Songs That Changed America — my touring lecture-concert</a></p>
+</footer>
+
+</body>
+</html>
