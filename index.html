@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JJ Music Lessons — Guitar, Bass, Drums, Vocals, Recording &amp; Songwriting | Edmond &amp; Environs</title>
-<meta name="description" content="Private one-on-one lessons in guitar, bass, drums, vocals, Logic Pro recording, and songwriting in Edmond, OK. In-studio, in-home, or online with a working musician and longtime teacher.">
+<title>JJ Music Lessons — Guitar, Ukulele, Bass, Drums, Vocals, Recording &amp; Songwriting | Edmond &amp; Environs</title>
+<meta name="description" content="Private one-on-one lessons in guitar, ukulele, bass, drums, vocals, Logic Pro recording, and songwriting in Edmond, OK. In-studio, in-home, or online with a working musician and longtime teacher.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -231,6 +231,16 @@
     letter-spacing: 0.08em;
   }
   .service-card p { color: var(--ink-soft); font-size: 0.96rem; margin: 0; }
+  .service-card .level {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px dotted var(--line);
+    font-family: 'Space Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--denim);
+  }
 
   .setup-callout {
     margin-top: 24px;
@@ -453,6 +463,8 @@
   .book-card h3 { color: var(--paper); font-size: 1.4rem; margin: 8px 0 6px; }
   .book-card p { color: rgba(242,236,219,0.75); font-size: 0.92rem; margin-bottom: 18px; }
   .book-card .btn-rust { box-shadow: 3px 3px 0 rgba(0,0,0,0.35); }
+  .book-btns { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+  .book-btns .btn { text-align: center; }
 
   .book-locations {
     font-family: 'Space Mono', monospace;
@@ -517,7 +529,7 @@
     <div>
       <div class="eyebrow">Edmond &amp; Environs · One-on-One Lessons</div>
       <h1>Learn from a musician who writes, records, performs — and builds every lesson around your goals.</h1>
-      <p class="lede">Private lessons in guitar, bass, drums, vocals, Logic Pro recording, songwriting and music theory — taught by a working musician with decades of experience.</p>
+      <p class="lede">Private lessons in guitar, ukulele, bass, drums, vocals, Logic Pro recording, songwriting and music theory — taught by a working musician with decades of experience.</p>
       <div class="hero-ctas">
         <a class="btn btn-rust" href="#book">Book a Lesson</a>
         <a class="btn btn-outline" href="#lessons">See What I Teach</a>
@@ -590,7 +602,7 @@
     <div class="pull-tag" style="max-width:64ch; font-size:1.15rem; margin-bottom:0;">
       According to Fender's research, 9 out of 10 people who pick up the guitar quit within their first year. I don't think it's because guitar is too hard — I think it's because too many people either try to go it alone, or get taught in a way that makes them forget why they wanted to play in the first place.
       <br><br>
-      My goal is to make sure you're part of the 10% who stick with it — and that goes for whatever you come to me with: guitar, bass, singing, songwriting, production, or anything else you want to learn. More than that, I want to teach you how to become your own teacher — so music stays a source of joy, creativity, and growth for the rest of your life.
+      My goal is to make sure you're part of the 10% who stick with it — and that goes for whatever you come to me with: guitar, ukulele, bass, drums, singing, songwriting, production, or anything else you want to learn. More than that, I want to teach you how to become your own teacher — so music stays a source of joy, creativity, and growth for the rest of your life.
     </div>
     <div style="margin-top:16px; font-family:'Space Mono',monospace; font-size:0.8rem; letter-spacing:0.04em; color: var(--ink-soft);">— Jeremiah Jacques</div>
   </div>
@@ -600,33 +612,44 @@
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">What I Teach</div>
-      <h2>Six paths, one teacher</h2>
+      <h2>Seven paths, one teacher</h2>
       <p>Every lesson is one-on-one and built around what you actually want to play, write, or record — not a fixed curriculum you're forced to follow.</p>
     </div>
     <div class="services-grid">
       <div class="service-card">
         <h3>Guitar <span class="tag">ACOUSTIC / ELECTRIC</span></h3>
         <p>From first chords to advanced technique — fingerstyle, lead playing, rhythm, and improvisation, drawn from years of gigging and recording across rock, funk, folk, and everything in between.</p>
+        <div class="level">Levels: Beginner → Advanced</div>
+      </div>
+      <div class="service-card">
+        <h3>Ukulele <span class="tag">GREAT FIRST INSTRUMENT</span></h3>
+        <p>Small, friendly, and easy on young fingers — a perfect first instrument for kids and a fun one for adults. You'll be strumming real songs early on, and since the chord shapes carry straight over to guitar, it's a natural stepping stone whenever you're ready to make the jump.</p>
+        <div class="level">Levels: Beginner → Intermediate</div>
       </div>
       <div class="service-card">
         <h3>Bass Guitar <span class="tag">GROOVE &amp; FOUNDATION</span></h3>
         <p>Learn to lock in with a drummer, build a groove from the ground up, and understand the role bass plays in holding a song together — whether you're starting fresh or switching over from guitar.</p>
+        <div class="level">Levels: Beginner → Intermediate</div>
       </div>
       <div class="service-card">
         <h3>Drums <span class="tag">FULL KIT</span></h3>
         <p>Groove, timing, and independence — built up at a pace that fits complete beginners and returning players alike.</p>
+        <div class="level">Levels: Beginner → Intermediate</div>
       </div>
       <div class="service-card">
         <h3>Vocal Coaching <span class="tag">TECHNIQUE &amp; PERFORMANCE</span></h3>
         <p>Breath support, range, tone, and the practical stagecraft of actually performing a song in front of people.</p>
+        <div class="level">Levels: Beginner → Intermediate · Mainly rock styles</div>
       </div>
       <div class="service-card">
         <h3>Logic Pro &amp; Recording <span class="tag">HOME STUDIO</span></h3>
         <p>Learn to track, edit, mix and master your own music — real workflow, not just theory about software you'll never open again.</p>
+        <div class="level">Requires a Mac with Logic Pro installed</div>
       </div>
       <div class="service-card">
         <h3>Songwriting &amp; Theory <span class="tag">FROM VISION TO SONG</span></h3>
-        <p>Already writing? We'll sharpen melody, harmony, structure, and lyric craft on whatever you bring in. Starting from zero? We'll build up over months—learning chord theory, why certain progressions work, and how to bend and break the &quot;rules&quot;—so you can turn your ideas and emotions into songs that never existed before.</p>
+        <p>Already writing? We'll sharpen melody, harmony, structure, and lyric craft on whatever you bring in. Still building your foundation? We'll build up over months—learning chord theory, why certain progressions work, and how to bend and break the &quot;rules&quot;—so you can turn your ideas and emotions into songs that never existed before.</p>
+        <div class="level">Some musical foundation recommended</div>
       </div>
     </div>
 
@@ -686,7 +709,7 @@
           <div class="price">$65</div>
         </div>
       </div>
-      <div class="menu-note">Location is selected as part of booking</div>
+      <div class="menu-note">Each location has its own booking button below</div>
     </div>
 
     <div class="menu-card">
@@ -696,26 +719,26 @@
         <div class="menu-head"><span>Package</span><span>Total</span></div>
         <div class="menu-row">
           <div class="who">4 × 30-Minute Lessons<small>My place, or Google Meet</small></div>
-          <div class="price">$108</div>
+          <div class="price">$114</div>
         </div>
         <div class="menu-row">
           <div class="who">4 × 30-Minute Lessons<small>I come to you</small></div>
-          <div class="price">$144</div>
+          <div class="price">$152</div>
         </div>
         <div class="menu-row">
           <div class="who">4 × 55-Minute Lessons<small>My place, or Google Meet</small></div>
-          <div class="price">$200</div>
+          <div class="price">$210</div>
         </div>
         <div class="menu-row" style="border-bottom:none; padding-bottom:0;">
           <div class="who">4 × 55-Minute Lessons<small>I come to you</small></div>
-          <div class="price">$236</div>
+          <div class="price">$248</div>
         </div>
       </div>
-      <div class="menu-note">Approximately 10% off individual lesson rates. Packages are paid upfront.</div>
+      <div class="menu-note">Packages are paid in advance.</div>
     </div>
 
     <div class="pay-note">
-      <p><strong>How payment works:</strong> After scheduling your lesson, I'll email you an invoice through PayPal. Your appointment is confirmed once payment is received.</p>
+      <p><strong>How payment works:</strong> After scheduling your lesson, I'll email you an invoice through PayPal. Your appointment is confirmed once payment is received. No PayPal account needed&mdash;you can pay with any debit or credit card right from the invoice.</p>
       <p><strong>Want a four-lesson package?</strong> Choose &ldquo;Four-lesson package&rdquo; on the booking form, and I'll invoice all four lessons at the discounted rate.</p>
     </div>
 
@@ -730,22 +753,26 @@
     <div class="section-head">
       <div class="eyebrow">Book a Lesson</div>
       <h2>Grab a time that works</h2>
-      <p>Choose your lesson length below, then pick your location (my place, your place, or Google Meet) during booking.</p>
+      <p>Choose your lesson length and where you'd like to meet — my home studio or Google Meet, or I come to you. In-home lessons are offered on select weekday afternoons.</p>
     </div>
     <div class="book-grid">
       <div class="book-card">
         <div class="eyebrow">Short &amp; Focused</div>
         <h3>30-Minute Lesson</h3>
         <p>Great for younger students, quick tune-ups, or a lighter weekly commitment.</p>
-        <a class="btn btn-rust" href="https://cal.com/jeremiah-jacques-mgfsjl/30-min-lesson" target="_blank" rel="noopener">Book 30 Minutes</a>
-        <div class="book-locations">$30 my place / Meet &nbsp;·&nbsp; $40 your place</div>
+        <div class="book-btns">
+          <a class="btn btn-rust" href="https://cal.com/jeremiah-jacques-mgfsjl/30-min-lesson-in-jj-home-studio" target="_blank" rel="noopener">My Studio or Google Meet · $30</a>
+          <a class="btn btn-outline" href="https://cal.com/jeremiah-jacques-mgfsjl/30-minute-lesson-at-student-home" target="_blank" rel="noopener">I Come to You · $40</a>
+        </div>
       </div>
       <div class="book-card">
         <div class="eyebrow">Full Session</div>
         <h3>55-Minute Lesson</h3>
         <p>Room to really dig in — best for older students, recording sessions, and songwriting work.</p>
-        <a class="btn btn-rust" href="https://cal.com/jeremiah-jacques-mgfsjl/55min" target="_blank" rel="noopener">Book 55 Minutes</a>
-        <div class="book-locations">$55 my place / Meet &nbsp;·&nbsp; $65 your place</div>
+        <div class="book-btns">
+          <a class="btn btn-rust" href="https://cal.com/jeremiah-jacques-mgfsjl/55min" target="_blank" rel="noopener">My Studio or Google Meet · $55</a>
+          <a class="btn btn-outline" href="https://cal.com/jeremiah-jacques-mgfsjl/55-min-lesson-at-student-home" target="_blank" rel="noopener">I Come to You · $65</a>
+        </div>
       </div>
     </div>
   </div>
@@ -785,7 +812,7 @@
 
 <footer>
   <div class="foot-name">JJ Music Lessons</div>
-  <p>Guitar · Bass · Drums · Vocal Coaching · Logic Pro &amp; Recording · Songwriting &amp; Theory</p>
+  <p>Guitar · Ukulele · Bass · Drums · Vocal Coaching · Logic Pro &amp; Recording · Songwriting &amp; Theory</p>
   <p>Edmond and surrounding communities</p>
   <div class="foot-divider"></div>
   <p><a href="mailto:jerjacques@gmail.com">jerjacques@gmail.com</a></p>
