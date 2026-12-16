@@ -379,6 +379,8 @@
   .pay-note p { margin: 0; }
   .pay-note p + p { margin-top: 10px; }
   .pay-note strong { color: var(--denim-dark); }
+  .pay-note .pay-link { font-family: 'Space Mono', monospace; font-size: 0.78rem; letter-spacing: 0.04em; }
+  .pay-note .pay-link a { color: var(--rust-dark); text-underline-offset: 3px; }
 
   .area-note {
     margin-top: 22px;
@@ -390,6 +392,44 @@
     color: var(--ink-soft);
   }
   .area-note strong { color: var(--denim-dark); }
+
+  .fund-note {
+    margin-top: 22px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--denim);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+  .fund-note h3 { margin: 0 0 10px; font-size: 1.15rem; color: var(--denim-dark); }
+  .fund-note p { margin: 0; }
+  .fund-note p + p { margin-top: 10px; }
+  .fund-note strong { color: var(--denim-dark); }
+  .fund-status {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-left: 6px;
+    vertical-align: 2px;
+    white-space: nowrap;
+  }
+  .fund-status.approved { background: var(--denim); color: var(--cream); }
+  .fund-status.pending { border: 1px solid var(--rust); color: var(--rust-dark); }
+  .hero-badge {
+    margin-top: 22px;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--rust-light);
+  }
+  .hero-badge a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
   /* ---------- ABOUT ---------- */
   .about-grid {
@@ -556,6 +596,7 @@
         <a class="btn btn-rust" href="#book">Book a Lesson</a>
         <a class="btn btn-outline" href="#lessons">See What I Teach</a>
       </div>
+      <div class="hero-badge">&#10003; <a href="#school-funds">Approved Epic Charter Schools Learning Fund Vendor</a></div>
     </div>
     <div class="hero-art" aria-hidden="true">
       <svg class="rig" viewBox="0 0 560 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -764,8 +805,17 @@
     </div>
 
     <div class="pay-note">
-      <p><strong>How payment works:</strong> After scheduling your lesson, I'll email you an invoice through PayPal. Your appointment is confirmed once payment is received. No PayPal account needed&mdash;you can pay with any debit or credit card right from the invoice.</p>
+      <p><strong>How payment works:</strong> After scheduling your lesson, I'll email you an invoice through PayPal. Your appointment is confirmed once payment is received. No PayPal account needed&mdash;you can pay with any debit or credit card right from the invoice. (Epic families: see <a href="#school-funds">school learning funds</a> below&mdash;you won't need to pay out of pocket.)</p>
       <p><strong>Want a four-lesson package?</strong> Choose &ldquo;Four-lesson package&rdquo; on the booking form, and I'll invoice all four lessons at the discounted rate.</p>
+      <p class="pay-link"><a href="https://www.paypal.com/ncp/payment/YSACWAFLEP6FA" target="_blank" rel="noopener">Make a payment online &rarr;</a></p>
+    </div>
+
+    <div class="fund-note" id="school-funds">
+      <h3>Using school learning funds</h3>
+      <p><strong>Epic Charter Schools</strong> <span class="fund-status approved">Approved vendor</span><br>
+      JJ Music Lessons is an approved Epic Learning Fund vendor. When you book, just let me know your student is enrolled with Epic. You'll request the lessons through your Parent Portal, and I'll invoice Epic directly, so there's nothing to pay out of pocket. Please get the request approved before our first lesson so it can be covered.</p>
+      <p><strong>Braintree</strong> <span class="fund-status pending">Approval in progress</span><br>
+      I'm close to being approved as a Braintree vendor. If your family uses Braintree funds, <a href="mailto:jerjacques@gmail.com">send me a note</a> and I'll let you know as soon as lessons can be covered.</p>
     </div>
 
     <div class="area-note">
